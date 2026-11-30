@@ -1,0 +1,39 @@
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background: #08111f;
+    color:#edf4ff;
+    font-family: 'Arial', sans-serif;
+    min-height: 100vh;
+}
+button{
+    background: #287ee8;
+    color: white;
+    border: 0;
+    padding: 12px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 8px;
+}
+button:hover {
+    background: #1765c3;
+}
+/* Creates the top navigation bar */
+.topbar{
+    min-height: 82px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background: #111f34;
+    padding: 15px 4%;
+    border-bottom: 1px solid #2a3d59;
+    
+}
